@@ -51,5 +51,5 @@ Python · pandas · NumPy · scikit-learn · matplotlib · seaborn
 
 **Nursena Ozdemir**: Computing graduate (BSc, 2:1) and MSc Data Science student. Aspiring AI engineer.
 
-[LinkedIn]: (https://www.linkedin.com/in/nursena-ozdemir-6890b8292/)
-[GitHub]: (https://github.com/NursenaOzdemir001)
+[LinkedIn]: https://www.linkedin.com/in/nursena-ozdemir-6890b8292/
+[GitHub]: https://github.com/NursenaOzdemir001
